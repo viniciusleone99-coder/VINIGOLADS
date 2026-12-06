@@ -210,7 +210,7 @@ footer a:hover{color:var(--lime)}
         <ul>
           <li><a href="#privacidade">Política de Privacidade</a></li>
           <li><a href="#reembolso">Reembolso e Cancelamento</a></li>
-          <li><a href="#termos">Termos de Uso</a></li>
+          <li><a id="termos" href="/termos.html">Termos de serviço</a></li>
         </ul>
       </div>
       <div>
@@ -253,19 +253,6 @@ footer a:hover{color:var(--lime)}
       <h5>Contestações</h5>
       <ul><li>Você pode falar com o atendimento sobre cobranças sem prejuízo do seu direito de contestação.</li><li>O atendimento analisará a solicitação.</li></ul>
     </details>
-<details class="pd" id="termos"><summary>Termos de Uso</summary>
-      <ul><li>Estes termos abrangem os produtos digitais oferecidos pela VinigolADS, sem prejuízo dos direitos obrigatórios do consumidor.</li></ul>
-      <h5>O serviço</h5>
-      <ul><li>Os produtos e conteúdos digitais são descritos nesta página e nas respectivas ofertas comerciais.</li></ul>
-      <h5>Aviso de saúde</h5>
-      <ul><li>O conteúdo é informativo e não substitui consulta com nutricionista ou médico.</li><li>Em caso de doença, alergia, gestação ou restrição alimentar, procure um profissional antes de mudar sua dieta.</li></ul>
-      <h5>Sua conta e uso</h5>
-      <ul><li>Você é responsável pelas informações da sua conta e pelo uso que fizer do app.</li><li>Não é permitido copiar, revender ou usar os produtos digitais de forma ilegal ou que prejudique outros usuários.</li></ul>
-      <h5>Propriedade intelectual</h5>
-      <ul><li>Os conteúdos e marcas estão sujeitos aos direitos de propriedade intelectual de seus respectivos titulares.</li></ul>
-      <h5>Alterações e lei aplicável</h5>
-      <ul><li>Podemos atualizar estes termos e avisaremos sobre mudanças relevantes.</li><li>Aplica-se a lei brasileira, sem prejuízo das proteções obrigatórias do país de residência do consumidor.</li></ul>
-    </details>
 </div>
     <div class="legal">
       <ul>
@@ -282,7 +269,23 @@ document.getElementById('y').textContent=new Date().getFullYear();
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 
-document.querySelectorAll('a[href^="#"]').forEach(function(l){l.addEventListener('click',function(){var d=document.querySelector(l.getAttribute('href'));if(d&&d.tagName==='DETAILS')d.open=true})});
+function mostrarPolitica() {
+  if (location.hash === '#termos') {
+    location.replace('/termos.html');
+    return;
+  }
+  var secao = document.getElementById(location.hash.slice(1));
+  if (secao && secao.tagName === 'DETAILS') {
+    secao.open = true;
+  }
+}
+window.addEventListener('hashchange', mostrarPolitica);
+document.querySelectorAll('a[href="#privacidade"], a[href="#reembolso"]').forEach(function(link) {
+  link.addEventListener('click', function() {
+    document.getElementById(link.hash.slice(1)).open = true;
+  });
+});
+mostrarPolitica();
 </script>
 </body>
 </html>
