@@ -147,6 +147,10 @@ footer a:hover{color:var(--lime)}
 .fgrid{overflow-wrap:anywhere}
 @media(max-width:860px){.prod .feat{grid-template-columns:1fr;gap:0}}
 @media(max-width:480px){.wrap{padding-inline:18px}.logo{font-size:17px;gap:6px}.nav .btn{padding:10px 14px}.hero .wrap{gap:28px}.hero{padding-top:104px}.hero p.lead{font-size:18px}.banner .btn{width:100%}}
+.product-name{text-decoration:underline;text-underline-offset:.15em}
+.product-checkout{display:inline-flex;align-items:center;gap:.65em;margin-top:1rem;padding:.55em 1em;border-radius:999px;background:var(--lime);color:var(--ink);font-weight:600;text-decoration:none}
+.product-checkout:hover{text-decoration:underline}
+.prod a:focus-visible{outline:3px solid white;outline-offset:4px}
 </style>
 </head>
 <body>
@@ -172,7 +176,9 @@ footer a:hover{color:var(--lime)}
 <a class="portal-link" href="https://billing.stripe.com/p/login/00wdRb8bEcyv9GQ3JOfrW00">Gerenciar assinatura e faturas <span aria-hidden="true">↗</span></a>
 <a class="portal-link" href="#contato">Falar com o suporte <span aria-hidden="true">→</span></a></div></div></section>
 
-<section class="prod" id="lifeapp"><div class="wrap"><h2>Nossos produtos digitais</h2><div class="feat"><div><h3>LIFEAPP</h3><p>Aplicativo de receitas e sugestões de alimentação para organizar as refeições do dia a dia. Acesse pelo navegador, sem instalar.</p></div><div><h3>Protocollo Maschile / Protocole Masculin</h3><p>Conteúdo educativo digital sobre saúde sexual masculina, bem-estar e vitalidade.</p></div><div><h3>Glucomax</h3><p>Conteúdo digital sobre saúde e bem-estar. Se você adquiriu o Glucomax e precisa localizar o material, fale com o atendimento.</p></div></div></div></section>
+<section class="prod" id="lifeapp"><div class="wrap"><h2>Nossos produtos digitais</h2><div class="feat"><div><h3>LIFEAPP</h3><p>Aplicativo de receitas e sugestões de alimentação para organizar as refeições do dia a dia. Acesse pelo navegador, sem instalar.</p></div><div><h3>Protocollo Maschile / <a class="product-name" href="https://buy.stripe.com/5kQ3cx8bE9mj8CM1BGfrW01" lang="fr">Protocole Masculin</a></h3>
+<p>Conteúdo educativo digital sobre saúde sexual masculina, bem-estar e vitalidade. A assinatura da versão francesa aparece na Stripe como <span lang="fr">Force Intérieure</span>.</p>
+<a class="product-checkout" href="https://buy.stripe.com/5kQ3cx8bE9mj8CM1BGfrW01">Assinar Protocole Masculin pela Stripe <span aria-hidden="true">↗</span></a></div><div><h3>Glucomax</h3><p>Conteúdo digital sobre saúde e bem-estar. Se você adquiriu o Glucomax e precisa localizar o material, fale com o atendimento.</p></div></div></div></section>
 
 <section class="about" id="sobre"><div class="wrap"><div><h2>Sobre a VITALITY DIGITAL</h2></div><div><p>VITALITY DIGITAL é a marca comercial utilizada pela VinigolADS, operação brasileira de produtos digitais com atendimento a clientes internacionais.</p><p>Os conteúdos são informativos. Não substituem avaliação médica, diagnóstico ou tratamento e não garantem resultados individuais.</p></div></div></section>
 
