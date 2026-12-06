@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VITALITY DIGITAL | Produtos digitais e atendimento</title>
-<meta name="description" content="VITALITY DIGITAL, marca comercial da VinigolADS: conteúdos digitais de alimentação, bem-estar e vitalidade masculina, informações de compra e atendimento.">
+<meta name="description" content="VITALITY DIGITAL, marca comercial da VinigolADS: conteúdos digitais de alimentação, bem-estar e vitalidade masculina, informações institucionais e atendimento ao cliente.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
@@ -135,6 +135,18 @@ footer a:hover{color:var(--lime)}
   *{transition:none!important;scroll-behavior:auto!important}
   .rv{opacity:1;transform:none}
 }
+
+.plate-box{background:var(--ink);color:white;padding:clamp(24px,4vw,44px)}
+.plate-box h2{font-size:clamp(28px,3vw,38px);margin:0 0 12px}
+.plate-box p{color:#d0dfd8;margin-bottom:24px}
+.portal-link{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #537267;padding:14px 0;text-decoration:none;color:white;font-weight:600}
+.portal-link span{color:var(--lime)}
+.portal-link:hover{text-decoration:underline}
+.prod .feat{margin-top:36px;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.prod .feat div{padding:24px 0;border-left:0}
+.fgrid{overflow-wrap:anywhere}
+@media(max-width:860px){.prod .feat{grid-template-columns:1fr;gap:0}}
+@media(max-width:480px){.wrap{padding-inline:18px}.logo{font-size:17px;gap:6px}.nav .btn{padding:10px 14px}.hero .wrap{gap:28px}.hero{padding-top:104px}.hero p.lead{font-size:18px}.banner .btn{width:100%}}
 </style>
 </head>
 <body>
@@ -146,7 +158,7 @@ footer a:hover{color:var(--lime)}
       <ul>
         <li><a href="#lifeapp">Produtos</a></li>
         <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#valores">Valores</a></li>
+        <li><a href="#valores">Informações ao cliente</a></li>
         <li><a href="#duvidas">Dúvidas</a></li>
       </ul>
     </nav>
@@ -155,17 +167,20 @@ footer a:hover{color:var(--lime)}
 </header>
 
 <main id="topo">
-<section class="hero"><div class="wrap"><div><h1>VITALITY DIGITAL</h1><p class="lead">Marca comercial da VinigolADS. Produtos e conteúdos digitais sobre alimentação, bem-estar e vitalidade masculina, incluindo conteúdos sobre saúde sexual masculina.</p><div class="cta-row"><a class="btn" href="#lifeapp">Conheça os produtos</a><a class="btn ghost" href="#contato">Atendimento</a></div></div><div class="plate-box"><h2>Informações de compra</h2><p>Oferecemos conteúdos digitais, compras individuais, ofertas adicionais e assinaturas. O preço, a moeda, a periodicidade e as condições de cada oferta devem ser apresentados antes da confirmação do pagamento.</p><h2>Reconheça sua cobrança</h2><p>O identificador cadastrado na Stripe é VITALITY DIGITAL (prefixo VITALITY). Se não reconhecer uma cobrança, entre em contato conosco.</p></div></div></section>
+<section class="hero"><div class="wrap"><div><h1>VITALITY DIGITAL</h1><p class="lead">A VITALITY DIGITAL é a marca da VinigolADS para produtos digitais de alimentação e bem-estar. Conheça nossos conteúdos ou encontre ajuda com acesso, assinaturas e cobranças.</p><div class="cta-row"><a class="btn" href="#lifeapp">Conheça os produtos</a><a class="btn ghost" href="#contato">Atendimento</a></div></div><div class="plate-box"><h2>Área do cliente</h2>
+<p>Use o e-mail da compra para acessar o portal da Stripe.</p>
+<a class="portal-link" href="https://billing.stripe.com/p/login/00wdRb8bEcyv9GQ3JOfrW00">Gerenciar assinatura e faturas <span aria-hidden="true">↗</span></a>
+<a class="portal-link" href="#contato">Falar com o suporte <span aria-hidden="true">→</span></a></div></div></section>
 
-<section class="prod" id="lifeapp"><div class="wrap"><h2>Nossos produtos digitais</h2><p class="sub">Conheça as linhas de conteúdo e consulte o atendimento para obter informações sobre a oferta específica, acesso, preço e assinatura.</p><div class="feat"><div><h3>LIFEAPP</h3><p>Webapp de receitas naturais, sugestões de alimentação e organização da rotina alimentar.</p></div><div><h3>Protocollo Maschile / Protocole Masculin</h3><p>Conteúdo digital sobre vitalidade, bem-estar e saúde sexual masculina.</p></div><div><h3>Glucomax</h3><p>Oferta digital relacionada a saúde e bem-estar. Consulte as informações específicas da oferta e seus conteúdos antes da compra.</p></div><div><h3>Acesso e suporte</h3><p>Para dúvidas sobre seu produto, acesso digital, renovação ou cancelamento, utilize o atendimento indicado nesta página.</p></div></div></div></section>
+<section class="prod" id="lifeapp"><div class="wrap"><h2>Nossos produtos digitais</h2><div class="feat"><div><h3>LIFEAPP</h3><p>Aplicativo de receitas e sugestões de alimentação para organizar as refeições do dia a dia. Acesse pelo navegador, sem instalar.</p></div><div><h3>Protocollo Maschile / Protocole Masculin</h3><p>Conteúdo educativo digital sobre saúde sexual masculina, bem-estar e vitalidade.</p></div><div><h3>Glucomax</h3><p>Conteúdo digital sobre saúde e bem-estar. Se você adquiriu o Glucomax e precisa localizar o material, fale com o atendimento.</p></div></div></div></section>
 
 <section class="about" id="sobre"><div class="wrap"><div><h2>Sobre a VITALITY DIGITAL</h2></div><div><p>VITALITY DIGITAL é a marca comercial utilizada pela VinigolADS, operação brasileira de produtos digitais com atendimento a clientes internacionais.</p><p>Os conteúdos são informativos. Não substituem avaliação médica, diagnóstico ou tratamento e não garantem resultados individuais.</p></div></div></section>
 
-<section class="values" id="valores"><div class="wrap"><h2>Informações para consumidores</h2><div class="vgrid"><div><h3>Transparência</h3><p>Confira preço, moeda, conteúdo e condições de renovação antes de comprar.</p></div><div><h3>Atendimento</h3><p>Solicite ajuda com acesso, cobrança, reembolso ou cancelamento pelo e-mail de suporte.</p></div><div><h3>Conteúdo informativo</h3><p>Procure orientação profissional para decisões relacionadas à sua saúde.</p></div></div></div></section>
+<section class="values" id="valores"><div class="wrap"><h2>Informações ao cliente</h2><div class="vgrid"><div><h3>Cobrança na fatura</h3><p>Procure por <strong>VITALITY DIGITAL</strong> ou pelo prefixo <strong>VITALITY</strong>. Se tiver dúvidas sobre um lançamento, fale com a nossa equipe.</p></div><div><h3>Assinaturas</h3><p>Consulte faturas ou cancele a renovação no <a href="https://billing.stripe.com/p/login/00wdRb8bEcyv9GQ3JOfrW00">portal do cliente</a> usando o e-mail da compra.</p></div><div><h3>Reembolsos</h3><p>Consulte os prazos e veja como fazer o pedido na <a href="#reembolso">política de reembolso e cancelamento</a>.</p></div></div></div></section>
 
-<section class="faq" id="duvidas"><div class="wrap"><h2>Dúvidas frequentes</h2><details><summary>Como recebo meu produto?</summary><p>Consulte as instruções de acesso enviadas após a compra. Se não recebeu ou não consegue acessar, fale com o suporte.</p></details><details><summary>Como cancelar uma assinatura?</summary><p>Acesse o <a href="https://billing.stripe.com/p/login/00wdRb8bEcyv9GQ3JOfrW00">portal do cliente Stripe</a> com o e-mail utilizado na compra ou envie uma solicitação ao atendimento. Consulte também a política de cancelamento abaixo.</p></details><details><summary>Qual é o preço?</summary><p>O preço depende da oferta contratada. Confira o total, a moeda e, se aplicável, o valor e a frequência da renovação na página de pagamento.</p></details><details><summary>O conteúdo substitui tratamento médico?</summary><p>Não. Consulte um profissional de saúde qualificado.</p></details></div></section>
+<section class="faq" id="duvidas"><div class="wrap"><h2>Dúvidas frequentes</h2><details><summary>Como recebo meu produto?</summary><p>Consulte as instruções de acesso enviadas após a compra. Se não recebeu ou não consegue acessar, fale com o suporte.</p></details><details><summary>Como cancelar uma assinatura?</summary><p>Acesse o <a href="https://billing.stripe.com/p/login/00wdRb8bEcyv9GQ3JOfrW00">portal do cliente Stripe</a> com o e-mail utilizado na compra ou envie uma solicitação ao atendimento. Consulte também a política de cancelamento abaixo.</p></details><details><summary>Preciso de ajuda com uma cobrança. O que devo informar?</summary><p>Envie o e-mail usado na compra, a data e o valor da cobrança ao <a href="#contato">atendimento</a>. Guarde os dados do cartão e os códigos de segurança apenas com você.</p></details><details><summary>O conteúdo substitui tratamento médico?</summary><p>Não. Consulte um profissional de saúde qualificado.</p></details></div></section>
 
-<section class="final" id="contato"><div class="wrap"><div class="banner"><h2>Como podemos ajudar?</h2><p>Atendimento para acesso, dúvidas, cobranças, reembolsos e cancelamentos.</p><div class="cta-row" style="justify-content:center"><a class="btn" href="https://billing.stripe.com/p/login/00wdRb8bEcyv9GQ3JOfrW00">Gerenciar assinatura e faturas</a><a class="btn" href="mailto:viniciusleone99@gmail.com">Enviar e-mail ao suporte</a></div><p style="margin:20px 0 0">Use o e-mail da compra para acessar o portal Stripe, consultar faturas, atualizar seu cartão ou cancelar sua assinatura. Se não encontrar sua compra, fale com o atendimento.</p></div></div></section>
+<section class="final" id="contato"><div class="wrap"><div class="banner"><h2>Como podemos ajudar?</h2><p>Atendimento para acesso, dúvidas, cobranças, reembolsos e cancelamentos.</p><div class="cta-row" style="justify-content:center"><a class="btn" href="https://billing.stripe.com/p/login/00wdRb8bEcyv9GQ3JOfrW00">Gerenciar assinatura e faturas</a><a class="btn" href="mailto:viniciusleone99@gmail.com">Falar com o suporte</a></div><p style="margin:20px 0 0">Use o e-mail da compra para acessar o portal Stripe, consultar faturas, atualizar seu cartão ou cancelar sua assinatura. Se não encontrar sua compra, fale com o atendimento.</p></div></div></section>
 </main>
 
 <footer>
@@ -177,8 +192,7 @@ footer a:hover{color:var(--lime)}
           <li>Marca comercial: VITALITY DIGITAL</li>
           <li>Produtos e conteúdos digitais</li>
           <li>Rua do Angico, 1646, Brasil</li>
-          <li>CPF: 026.835.705-62</li>
-          <li>Razão social: VINIGOLADS</li>
+
         </ul>
       </div>
       <div>
@@ -186,7 +200,7 @@ footer a:hover{color:var(--lime)}
         <ul>
           <li><a href="#lifeapp">Produtos</a></li>
           <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#valores">Valores</a></li>
+          <li><a href="#valores">Informações ao cliente</a></li>
           <li><a href="#duvidas">Dúvidas</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
@@ -203,7 +217,6 @@ footer a:hover{color:var(--lime)}
         <h4>Atendimento</h4>
         <ul>
           <li>E-mail: <a href="mailto:viniciusleone99@gmail.com">viniciusleone99@gmail.com</a></li>
-          <li>Telefone / WhatsApp: (74) 9994-6008</li>
           <li>Segunda a sexta, 9h às 18h</li>
         </ul>
       </div>
@@ -228,13 +241,13 @@ footer a:hover{color:var(--lime)}
     </details>
 <details class="pd" id="reembolso"><summary>Política de Reembolso e Cancelamento</summary>
       <h5>Direito de arrependimento</h5>
-      <ul><li>Em compras feitas pela internet, você pode desistir em até 7 dias corridos após a contratação (art. 49 do Código de Defesa do Consumidor) e receber o reembolso integral.</li></ul>
+      <ul><li>Nas compras pela internet sujeitas ao Código de Defesa do Consumidor brasileiro, você pode desistir em até 7 dias corridos, contados da assinatura do contrato ou do recebimento do produto ou serviço, conforme o caso. O reembolso é integral.</li></ul>
       <h5>Consumidores internacionais</h5><ul><li>Os direitos obrigatórios do consumidor no país de residência permanecem preservados, inclusive direitos de desistência aplicáveis na União Europeia e suas condições específicas para conteúdo digital.</li></ul><h5>Depois dos 7 dias</h5>
       <ul><li>Reembolsos fora desse prazo são analisados caso a caso, por exemplo em cobrança duplicada, cobrança indevida ou falha do serviço que impeça o uso do produto digital e que não tenhamos resolvido.</li></ul>
       <h5>Como pedir</h5>
-      <ul><li>Envie um e-mail para o atendimento informando o e-mail da compra e o motivo.</li><li>Respondemos em até 3 dias úteis.</li></ul>
+      <ul><li>Envie seu pedido para <a href="mailto:viniciusleone99@gmail.com">viniciusleone99@gmail.com</a> e informe o e-mail da compra. No exercício do direito de arrependimento, explicar o motivo é opcional.</li><li>Você tem direito à confirmação imediata do recebimento da solicitação de arrependimento.</li></ul>
       <h5>Prazo do reembolso</h5>
-      <ul><li>Aprovado o pedido, iniciamos o reembolso em até 10 dias úteis, na mesma forma de pagamento.</li><li>O valor pode levar mais alguns dias para aparecer na fatura, conforme o banco ou a operadora do cartão.</li></ul>
+      <ul><li>No exercício do direito de arrependimento, comunicamos imediatamente o pedido à instituição financeira para impedir o lançamento ou solicitar o estorno integral na forma de pagamento utilizada.</li><li>O valor pode levar mais alguns dias para aparecer na fatura, conforme o banco ou a operadora do cartão.</li></ul>
       <h5>Cancelamento de assinatura</h5>
       <ul><li>Se o produto for cobrado por assinatura, você pode cancelar a qualquer momento pelo <a href="https://billing.stripe.com/p/login/00wdRb8bEcyv9GQ3JOfrW00">portal do cliente Stripe</a> ou pelo atendimento.</li><li>O acesso continua até o fim do período já pago e não há novas cobranças depois do cancelamento.</li></ul>
       <h5>Contestações</h5>
@@ -269,7 +282,7 @@ document.getElementById('y').textContent=new Date().getFullYear();
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 
-document.querySelectorAll('footer a[href^="#"]').forEach(function(l){l.addEventListener('click',function(){var d=document.querySelector(l.getAttribute('href'));if(d&&d.tagName==='DETAILS')d.open=true})});
+document.querySelectorAll('a[href^="#"]').forEach(function(l){l.addEventListener('click',function(){var d=document.querySelector(l.getAttribute('href'));if(d&&d.tagName==='DETAILS')d.open=true})});
 </script>
 </body>
 </html>
